@@ -1,0 +1,5 @@
+factor,scope,pct_estimate,detail,reference_year,source
+Ambient PM2.5 air pollution,Japan overall,9.8,Modeled vs. 2005 levels,2015,"GHM Open (Hori et al., 2021)"
+Secondhand smoke,Japanese women,9.1,vs. 1.4% in men,2015,GHM Open
+Secondhand smoke,Japanese men,1.4,Comparison with Japanese women (9.1%),2015,GHM Open
+Residential radon gas,Japan overall,4.2,95% CI 0.9–11.7% (BEIR VI model),2012,"Environ. Health Perspect. (PMC6072010, 2018)"

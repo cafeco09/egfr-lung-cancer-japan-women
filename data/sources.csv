@@ -1,0 +1,31 @@
+id,title,site,year,url
+1,"Vital Statistics of Japan (2025 final): lung cancer 73,935 deaths, 4.7% of all deaths",MHLW Japan,Sep 2026,https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/kakutei25/
+2,Vital Statistics of Japan 2025 final Table 9 (lung cancer deaths by sex),MHLW Japan,Nov 2026,https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/kakutei25/dl/03_toukeihyoR07.pdf
+3,"Vital Statistics of Japan 2025 annual summary, Table 7 (leading causes of death by age)",MHLW Japan,Jun 2026,https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/geppo/nengai25/index.html
+4,"Elderly population of Japan, Sept 15, 2026 (65+ 29.6%, 75+ 17.7%)",Statistics Bureau of Japan (MIC),Sep 2026,https://www.stat.go.jp/data/topics/pdf/topi149_01.pdf
+5,"Cancer mortality from Vital Statistics in Japan, 1958–2024 (women's lung deaths by age and ASR)",National Cancer Center Japan,Apr 2026,https://ganjoho.jp/reg_stat/statistics/data/dl/en.html
+6,"National Cancer Registry: 5-year relative survival (2018 lung cancer diagnoses, by sex)",National Cancer Center Japan,2026,https://ganjoho.jp/reg_stat/statistics/data/dl/excel/cancer_survivalNCR(2016-2018).xlsx
+7,Burden of cancer attributable to tobacco smoke in Japan in 2015,GHM Open · PMC11933966,,https://pmc.ncbi.nlm.nih.gov/articles/PMC11933966/
+8,Characteristics and prognosis of Japanese male and female lung cancer patients (never-smokers: 74.1% women vs. 11.7% men),BioBank Japan · PMC5350589,,https://pmc.ncbi.nlm.nih.gov/articles/PMC5350589/
+9,Ambient PM2.5 and lung cancer burden in Japan,GHM Open · Hori et al.,2021,https://www.jstage.jst.go.jp/article/ghmo/1/2/1_2021.01022/_article/-char/en
+10,Residential radon and lung cancer mortality (Japan: 4.2%),Environ. Health Perspect. · PMC6072010,May 2018,https://pmc.ncbi.nlm.nih.gov/articles/PMC6072010/
+11,GWAS loci and EGFR status in never-smoking Asian women (Japan subset: 62.6%),Human Molecular Genetics,Jan 2017,https://doi.org/10.1093/hmg/ddw414
+12,Lung adenocarcinoma promotion by air pollutants (PM2.5 and EGFR),Nature · Hill et al.,Apr 2023,https://www.nature.com/articles/s41586-023-05874-3
+13,Risk factors for NSCLC with and without EGFR mutation (smoking and sex),Japanese case-control study · PMC11158381,,https://pmc.ncbi.nlm.nih.gov/articles/PMC11158381/
+14,Increased prevalence of EGFR-mutant lung cancer in women and East Asians,Clinical Cancer Research,Jul 2008,https://aacrjournals.org/clincancerres/article/14/13/4079/72860/Increased-Prevalence-of-EGFR-Mutant-Lung-Cancer-in
+15,"Age at lung cancer diagnosis in females versus males who never smoke (NCC Japan, n=730: +3.3 yrs older in women)",British Journal of Cancer,Feb 2024,https://www.nature.com/articles/s41416-024-02592-z
+16,EGFR mutations and volume doubling time of NSCLC (EGFR-mutant median 676 days vs. 139 days),Journal of Thoracic Oncology · Nakamura et al.,Sep 2014,https://doi.org/10.1097/jto.0000000000000022
+17,Volume doubling time of ground-glass adenocarcinoma (median 725 days vs. 177 days),Journal of Thoracic Disease · Gunma University · PMC6196174,Sep 2018,https://pmc.ncbi.nlm.nih.gov/articles/PMC6196174/
+18,"The evolutionary history of 2,658 cancers (driver mutations can precede diagnosis by years to decades)",Nature · Gerstung et al. · PMC7054212,Feb 2020,https://pmc.ncbi.nlm.nih.gov/articles/PMC7054212/
+19,Updated analysis of NEJ009 (median OS 38.5 months gefitinib; 49.0 months with chemotherapy),Journal of Clinical Oncology · PMC9622660,Aug 2022,https://pmc.ncbi.nlm.nih.gov/articles/PMC9622660/
+20,Newly diagnosed NSCLC receiving only best supportive care (median OS 88 days),Annals of the Japanese Respiratory Society,Jan 2015,https://www.jstage.jst.go.jp/article/jjrs/4/1/4_04010059/_article/-char/en
+21,FLAURA Japanese subset (median overall survival not reached at that analysis),Japanese Journal of Clinical Oncology · PMC6322567,Jan 2019,https://pmc.ncbi.nlm.nih.gov/articles/PMC6322567/
+22,Family history of lung cancer and later lung cancer risk (JPHC: women HR 2.65),Chest · JPHC Study,Oct 2006,https://doi.org/10.1378/chest.130.4.968
+23,"Passive smoking and lung cancer in Japanese non-smoking women (husband smoking, adenocarcinoma HR 2.03)",International Journal of Cancer · Kurahashi et al.,2008,https://doi.org/10.1002/ijc.23116
+24,Reproductive factors and lung cancer risk among never-smoking Japanese women (21-year JPHC follow-up),"Cancer Epidemiology, Biomarkers & Prevention",2021,https://doi.org/10.1158/1055-9965.EPI-20-1399
+25,"Reproductive factors, hormone use and lung cancer among never-smoking Japanese women",International Journal of Cancer · Liu et al.,2005,https://doi.org/10.1002/ijc.21229
+26,Inherited lung cancer syndromes targeting never smokers (germline EGFR and Japanese HER2 G660D pedigree),Translational Lung Cancer Research · PMC6131180,2018,https://pmc.ncbi.nlm.nih.gov/articles/PMC6131180/
+27,Germline EGFR V843I in a Kumamoto family with multiple lung adenocarcinomas,Annals of Thoracic Surgery,Mar 2008,https://doi.org/10.1016/j.athoracsur.2007.10.012
+28,Predisposition to lung adenocarcinoma in a Japanese family harboring germline EGFR V843I,JCO Precision Oncology · PMC7446308,Jul 2019,https://pmc.ncbi.nlm.nih.gov/articles/PMC7446308/
+29,Li-Fraumeni syndrome-associated lung adenocarcinoma (median age 34 years),"Lung Cancer · Cancer Institute Hospital, Tokyo",2026,https://doi.org/10.1016/j.lungcan.2026.109559
+30,"Oncogenic alterations in young patients with lung adenocarcinoma (Aichi Cancer Center, age 40 or younger)",Cancer · Tanaka et al.,2017,https://doi.org/10.1002/cncr.30539

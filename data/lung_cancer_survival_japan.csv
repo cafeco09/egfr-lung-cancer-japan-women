@@ -1,0 +1,8 @@
+group,measure,result,scope
+"Japanese women, all stages","5-year relative survival, 2018 diagnoses",48.8%,"Japan, women"
+Localized,"5-year relative survival, 2018 diagnoses",81.1%,"Japan, both sexes"
+Regional,"5-year relative survival, 2018 diagnoses",39.3%,"Japan, both sexes"
+Distant,"5-year relative survival, 2018 diagnoses",11.7%,"Japan, both sexes"
+"Advanced EGFR+, gefitinib","Median overall survival, NEJ009",38.5 months,Japan trial
+"Advanced EGFR+, gefitinib + chemotherapy","Median overall survival, NEJ009",49.0 months,Japan trial
+"No anticancer therapy, best supportive care","Median overall survival, 75 patients",88 days,"Japan, selected"

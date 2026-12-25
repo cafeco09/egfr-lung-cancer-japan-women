@@ -1,0 +1,13 @@
+age_band,deaths,share_of_women_lung_deaths_pct,age_group_note
+<40,29,0.12,Sum of ages 0–39
+40–49,167,0.72,Sum of ages 40–44 and 45–49
+50–54,253,1.09,
+55–59,412,1.77,
+60–64,696,3.00,
+65–69,1251,5.38,
+70–74,2715,11.68,
+75–79,4111,17.69,
+80–84,4684,20.16,
+85+,8918,38.38,Registry reports ages 85 and older as a single band
+Unknown age,0,0.00,Included in all-ages total
+All ages,23236,100.00,"Lung, trachea; Female; 2024 final"

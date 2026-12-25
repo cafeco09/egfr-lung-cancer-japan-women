@@ -1,0 +1,7 @@
+hospital,egfr_pos,egfr_wt,known_tested,egfr_pct,not_examined
+NCCH,1089,662,1751,62.2,71
+NCCHE,110,72,182,60.4,323
+Kanagawa Cancer Center,108,31,139,77.7,0
+Akita University,63,57,120,52.5,10
+Gunma University,119,68,187,63.6,2
+Total (5 Japanese hospitals),1489,890,2379,62.6,406
