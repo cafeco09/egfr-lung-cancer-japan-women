@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-label="When lung cancer starts developing — and how long survival runs">
+<title>When lung cancer starts developing — and how long survival runs</title>
+<rect width="1200" height="720" fill="#F7F4EE"/>
+<rect width="1200" height="8" fill="#B5392A"/>
+<rect x="48" y="42" width="28" height="3" fill="#B5392A"/>
+<text x="86.0" y="48.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#B5392A" text-anchor="start" letter-spacing="1.6">JAPAN DATA  ·  SILENT GROWTH, DIAGNOSIS, AND SURVIVAL</text>
+<text x="48.0" y="92.0" font-family="Libre Baskerville, IBM Plex Serif, Georgia, serif" font-size="32" font-weight="700" fill="#1F1B16" text-anchor="start">When lung cancer starts developing — and how long survival runs</text>
+<text x="48.0" y="124.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#6B655C" text-anchor="start">A schematic, not a single clock. Doubling times describe visible growth. Survival after diagnosis changes sharply with stage and treatment.</text>
+<rect x="40" y="168" width="360" height="470" rx="16" fill="#FBF8F3" stroke="#B5392A" stroke-width="1.6" stroke-dasharray="6 5"/>
+<rect x="420" y="168" width="360" height="470" rx="16" fill="#FBF8F3" stroke="#E0D8CC" stroke-width="1.6"/>
+<rect x="800" y="168" width="360" height="470" rx="16" fill="#FBF8F3" stroke="#E0D8CC" stroke-width="1.6"/>
+<text x="64.0" y="204.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#B5392A" text-anchor="start" letter-spacing="1.4">BEFORE DIAGNOSIS</text>
+<text x="64.0" y="240.0" font-family="Libre Baskerville, IBM Plex Serif, Georgia, serif" font-size="26" font-weight="700" fill="#1F1B16" text-anchor="start">Silent growth</text>
+<text x="64.0" y="270.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#6B655C" text-anchor="start">Modeled estimate, varies widely. Not a countdown</text>
+<text x="64.0" y="290.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#6B655C" text-anchor="start">from the first mutated cell.</text>
+<text x="64.0" y="332.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#1F1B16" text-anchor="start">676 days</text>
+<text x="142.0" y="332.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#3E3A34" text-anchor="start">median volume doubling time, EGFR-</text>
+<text x="142.0" y="356.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#3E3A34" text-anchor="start">mutant NSCLC</text>
+<text x="64.0" y="380.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#1F1B16" text-anchor="start">139 days</text>
+<text x="142.0" y="380.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#3E3A34" text-anchor="start">without an EGFR mutation</text>
+<text x="64.0" y="404.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#1F1B16" text-anchor="start">725 days</text>
+<text x="142.0" y="404.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#3E3A34" text-anchor="start">ground-glass adenocarcinoma,</text>
+<text x="142.0" y="428.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#3E3A34" text-anchor="start">Gunma</text>
+<text x="64.0" y="452.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#1F1B16" text-anchor="start">177 days</text>
+<text x="142.0" y="452.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#3E3A34" text-anchor="start">adenocarcinoma without ground-</text>
+<text x="142.0" y="476.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#3E3A34" text-anchor="start">glass</text>
+<text x="64.0" y="516.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#6B655C" text-anchor="start">International model: driver mutations can precede</text>
+<text x="64.0" y="536.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#6B655C" text-anchor="start">diagnosis by years to decades. No single year-count</text>
+<text x="64.0" y="556.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#6B655C" text-anchor="start">for lung adenocarcinoma.</text>
+<text x="64.0" y="600.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#8A8378" text-anchor="start">Nakamura et al., J Thorac Oncol 2014 · Obayashi et al.,</text>
+<text x="64.0" y="618.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#8A8378" text-anchor="start">J Thorac Dis 2018 · Gerstung et al., Nature 2020</text>
+<text x="64.0" y="636.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#8A8378" text-anchor="start">(international)</text>
+<text x="444.0" y="204.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#B5392A" text-anchor="start" letter-spacing="1.4">AT DIAGNOSIS</text>
+<text x="444.0" y="240.0" font-family="Libre Baskerville, IBM Plex Serif, Georgia, serif" font-size="26" font-weight="700" fill="#1F1B16" text-anchor="start">Japanese women</text>
+<text x="444.0" y="272.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#6B655C" text-anchor="start">Never-smoking women with lung adenocarcinoma,</text>
+<text x="444.0" y="292.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#6B655C" text-anchor="start">NCC Japan case series.</text>
+<text x="444.0" y="340.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#1F1B16" text-anchor="start">59.9 years</text>
+<text x="548.0" y="340.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#3E3A34" text-anchor="start">mean age at diagnosis (SD 8.1;</text>
+<text x="444.0" y="364.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#3E3A34" text-anchor="start">n=625)</text>
+<text x="444.0" y="408.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#1F1B16" text-anchor="start">3.3 years older</text>
+<text x="572.0" y="408.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#3E3A34" text-anchor="start">than never-smoking men</text>
+<text x="444.0" y="432.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#3E3A34" text-anchor="start">(mean 56.6 years)</text>
+<text x="444.0" y="476.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#1F1B16" text-anchor="start">64.7 years</text>
+<text x="548.0" y="476.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#3E3A34" text-anchor="start">BioBank Japan women within 90</text>
+<text x="444.0" y="500.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#3E3A34" text-anchor="start">days of diagnosis, including smokers</text>
+<text x="444.0" y="600.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#8A8378" text-anchor="start">British Journal of Cancer 2024, Supplementary Table 1 ·</text>
+<text x="444.0" y="618.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#8A8378" text-anchor="start">BioBank Japan, PMC5350589</text>
+<text x="824.0" y="204.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#B5392A" text-anchor="start" letter-spacing="1.4">AFTER DIAGNOSIS</text>
+<text x="824.0" y="240.0" font-family="Libre Baskerville, IBM Plex Serif, Georgia, serif" font-size="26" font-weight="700" fill="#1F1B16" text-anchor="start">Survival by stage</text>
+<text x="824.0" y="272.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#6B655C" text-anchor="start">5-year relative survival, 2018 diagnoses. Stage is</text>
+<text x="824.0" y="292.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#6B655C" text-anchor="start">both sexes.</text>
+<text x="824.0" y="342.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="14" font-weight="600" fill="#1F1B16" text-anchor="start">Localized</text>
+<rect x="910" y="328" width="170" height="18" rx="3" fill="#EFE8DE"/>
+<rect x="910" y="328" width="137.9" height="18" rx="3" fill="#B5392A"/>
+<text x="1140.0" y="342.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#1F1B16" text-anchor="end">81.1%</text>
+<text x="824.0" y="378.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="14" font-weight="600" fill="#1F1B16" text-anchor="start">Regional</text>
+<rect x="910" y="364" width="170" height="18" rx="3" fill="#EFE8DE"/>
+<rect x="910" y="364" width="66.8" height="18" rx="3" fill="#C45A4A"/>
+<text x="1140.0" y="378.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#1F1B16" text-anchor="end">39.3%</text>
+<text x="824.0" y="414.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="14" font-weight="600" fill="#1F1B16" text-anchor="start">Distant</text>
+<rect x="910" y="400" width="170" height="18" rx="3" fill="#EFE8DE"/>
+<rect x="910" y="400" width="19.9" height="18" rx="3" fill="#E0A398"/>
+<text x="1140.0" y="414.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#1F1B16" text-anchor="end">11.7%</text>
+<text x="824.0" y="468.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#1F1B16" text-anchor="start">48.8%</text>
+<text x="878.0" y="468.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#3E3A34" text-anchor="start">Japanese women, all stages</text>
+<text x="824.0" y="498.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#1F1B16" text-anchor="start">38.5–49.0 months</text>
+<text x="968.0" y="498.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#3E3A34" text-anchor="start">median OS, treated advanced</text>
+<text x="824.0" y="520.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#3E3A34" text-anchor="start">EGFR+ (NEJ009)</text>
+<text x="824.0" y="550.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#1F1B16" text-anchor="start">88 days</text>
+<text x="896.0" y="550.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#3E3A34" text-anchor="start">median OS, best supportive care only</text>
+<text x="824.0" y="572.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#3E3A34" text-anchor="start">(selected NSCLC)</text>
+<text x="824.0" y="612.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#8A8378" text-anchor="start">NCC Japan National Cancer Registry · NEJ009, JCO</text>
+<text x="824.0" y="630.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#8A8378" text-anchor="start">2022 · Sato et al., JJRS 2015</text>
+<line x1="48" y1="660" x2="1152" y2="660" stroke="#DDD6CA" stroke-width="1"/>
+<text x="48.0" y="682.0" font-family="IBM Plex Sans, Liberation Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#8A8378" text-anchor="start">Schematic, not to scale. Stage survival is both sexes combined because the national file does not split stage by sex. Group figures do not predict any one person’s course.</text>
+</svg>
