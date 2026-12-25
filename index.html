@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why Lung Cancer Hits Older Japanese Women Who Never Smoked</title>
+<meta name="description" content="In aging Japan, most female lung cancer deaths occur past 75, most female patients never smoked, and EGFR mutations are the dominant driver.">
+<style>
+:root {
+  --bg: #F7F4EE;
+  --ink: #1F1B16;
+  --muted: #6B655C;
+  --card: #FBF8F3;
+  --line: #DDD6CA;
+  --accent: #B5392A;
+  --teal: #3C6E85;
+  --link: #8C3A2C;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 18px/1.65 "Libre Baskerville", "IBM Plex Serif", Georgia, serif;
+}
+.wrap { max-width: 860px; margin: 0 auto; padding: 0 22px; }
+header { padding-top: 28px; }
+.topbar { height: 8px; background: var(--accent); }
+.kicker {
+  font-family: "IBM Plex Sans", system-ui, sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 600;
+  margin: 22px 0 8px;
+}
+h1 { font-size: clamp(2rem, 4vw, 2.7rem); line-height: 1.18; margin: 0 0 12px; letter-spacing: -0.02em; }
+h2 { font-size: 1.55rem; line-height: 1.25; margin: 2.2em 0 0.4em; }
+h3 { font-size: 1.22rem; line-height: 1.3; margin: 1.7em 0 0.4em; }
+.lede { color: var(--muted); font-size: 1.08rem; margin-top: 0; }
+.caption { color: var(--muted); font-size: 0.95rem; margin-top: 0; }
+a { color: var(--link); }
+.files {
+  font-family: "IBM Plex Sans", system-ui, sans-serif;
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+.callout {
+  background: var(--card);
+  border-left: 4px solid var(--accent);
+  padding: 14px 18px;
+  margin: 22px 0;
+  border-radius: 8px;
+}
+nav.toc {
+  font-family: "IBM Plex Sans", system-ui, sans-serif;
+  font-size: 0.95rem;
+  background: #F1EBE2;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  margin: 22px 0 8px;
+}
+nav.toc ol, nav.toc ul { max-width: 860px; margin: 0 auto; padding: 12px 22px; }
+nav.toc li { margin: 3px 0; }
+nav.toc ul { list-style: none; padding-left: 22px; }
+nav.toc .sub { margin-left: 1.1em; color: var(--muted); }
+figure { margin: 18px 0 22px; }
+figure img { width: 100%; height: auto; display: block; border-radius: 8px; }
+.scroll { overflow-x: auto; margin: 14px 0 18px; }
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-family: "IBM Plex Sans", system-ui, sans-serif;
+  font-size: 0.92rem;
+  background: var(--card);
+}
+th, td { border-bottom: 1px solid var(--line); padding: 8px 9px; text-align: left; vertical-align: top; }
+th { font-weight: 600; }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+ol.steps { padding-left: 1.3em; }
+ol.steps li { margin: 0.55em 0; }
+ol.sources { padding-left: 1.4em; font-family: "IBM Plex Sans", system-ui, sans-serif; font-size: 0.95rem; }
+ol.sources li { margin: 0.45em 0; }
+footer { padding: 28px 0 56px; color: var(--muted); font-size: 0.95rem; }
+@media (max-width: 640px) {
+  body { font-size: 16.5px; }
+  h1 { font-size: 1.85rem; }
+  table { font-size: 0.74rem; }
+  th, td { padding: 6px 4px; overflow-wrap: anywhere; }
+  td.n, th.n { white-space: normal; }
+  ol.sources a { overflow-wrap: anywhere; }
+}
+</style>
+</head>
+<body>
+<div class="topbar"></div>
+<header class="wrap">
+<p class="files"><a href="README.md">README</a> · <a href="article.tex">LaTeX article</a> · <a href="data/README.md">Datasets</a> · <a href="https://github.com/cafeco09/egfr-lung-cancer-japan-women">GitHub repository</a> · <a href="https://cursor.com/canvas/store-ebb5e1ba-3440-40f1-ba53-efc20166ced5/47e1ea86-2345-4e5c-bf58-b0cea6546dd8">Article page</a></p>
+<p class="kicker">Japan data analysis · 2024–2026</p>
+<h1>Why Lung Cancer Hits Older Japanese Women Who Never Smoked</h1>
+<p class="lede">In aging Japan, most female lung cancer deaths occur past 75, most female patients never smoked, and EGFR mutations are the dominant driver.</p>
+<figure>
+<img src="charts/cover_women.svg" alt="Cover banner: Why Lung Cancer Hits Older Japanese Women Who Never Smoked">
+</figure>
+<div class="callout"><strong>Key takeaway.</strong> <strong>EGFR</strong> is a normal growth switch on the surface of lung cells. When it mutates during life, that switch can get stuck “on” and trigger lung cancer—even in people who have never smoked. In aging Japan, lung cancer is the <strong>#1 cancer killer</strong> among older women (ages 70–84), and most of them never smoked.</div>
+</header>
+
+<nav class="toc" aria-label="Table of contents">
+<ul>
+<li><a href="#aging">1. Lung cancer rises into old age for Japanese women</a></li>
+<li class="sub"><a href="#seven-years">Last 7 years: older vs. young women (2018–2024)</a></li>
+<li><a href="#non-smokers">2. Smoking isn't the whole story</a></li>
+<li class="sub"><a href="#exposures">Non-smoking exposures</a></li>
+<li><a href="#egfr">3. EGFR mutations in never-smoking women</a></li>
+<li><a href="#timeline">4. When it starts developing — and how long survival runs</a></li>
+<li class="sub"><a href="#earlier">Factors linked to earlier development</a></li>
+<li><a href="#sources">Sources</a></li>
+</ul>
+</nav>
+
+<main class="wrap">
+<section id="aging">
+<h2>1. Lung cancer rises into old age for Japanese women</h2>
+<p class="caption">Female lung cancer deaths by age in Japan, National Cancer Center Japan / MHLW Vital Statistics, 2024 final. 76.2% occur at age 75+ and 38.4% at 85+.</p>
+<p>As of September 15, 2026, <strong>29.6%</strong> of Japan’s population was 65 or older and <strong>17.7%</strong> was 75 or older (Statistics Bureau of Japan). Among Japanese women, lung cancer deaths climb steeply with age: <strong>76.2%</strong> occur at 75+ (vs. 67.4% for men) and <strong>38.4%</strong> at 85+ (vs. 23.5% for men), even though women’s age-adjusted lung cancer mortality fell <strong>21.4%</strong> from 2000 to 2024 (8.4 to 6.6 per 100,000; vs. down 31.9% for men).</p>
+<figure>
+<img src="charts/women_lung_age_2024.svg" alt="Female lung cancer deaths by age in Japan, 2024 final (women only)">
+</figure>
+<div class="scroll"><table>
+<thead><tr><th>Age band</th><th>#1 overall cause (2025)</th><th class="n">Women's lung deaths (2024)</th><th>Women's cancer rank (2024)</th></tr></thead>
+<tbody>
+<tr><td>60–64</td><td>Cancer (39.9%)</td><td class="n">696</td><td>#4</td></tr>
+<tr><td>65–69</td><td>Cancer (41.4%)</td><td class="n">1,251</td><td>#4</td></tr>
+<tr><td>70–74</td><td>Cancer (40.1%)</td><td class="n">2,715</td><td>#1</td></tr>
+<tr><td>75–79</td><td>Cancer (36.1%)</td><td class="n">4,111</td><td>#1</td></tr>
+<tr><td>80–84</td><td>Cancer (27.7%)</td><td class="n">4,684</td><td>#1</td></tr>
+<tr><td>85–89</td><td>Cancer (20.3%)</td><td class="n">8,918 (85+)</td><td>#2 (behind colorectal)</td></tr>
+<tr><td>90+</td><td>Old age / rōsui</td><td class="n">Included in 85+</td><td>See 85+</td></tr>
+</tbody></table></div>
+<p>Cancer as a whole is Japan’s #1 overall cause through ages 85–89, before old age (<em>rōsui</em>) takes over at 90+. Among cancers in women specifically, lung cancer is <strong>#1 from ages 70 through 84</strong>, and women’s deaths keep rising into the oldest group (8,918 at 85+, where colorectal narrowly ranks #1). The cancer registry groups ages 85 and older, so the 85–89 and 90+ rows share that lung count. In a 2024 <em>British Journal of Cancer</em> study, Japanese never-smoking women (National Cancer Center Japan, n=730) were also diagnosed with lung adenocarcinoma <strong>3.3 years older</strong> than never-smoking men (95% CI 1.0–5.6)—an exception to the pattern seen in other populations.</p>
+
+<section id="seven-years">
+<h3>Last 7 years: older vs. young women (2018–2024)</h3>
+<p class="caption">Percent change in annual lung cancer deaths since 2018 (Japanese women only; NCC Japan 1958–2024 final). Shown as % change because under-50 deaths are under 1.3% of the total and would sit flat on a shared count axis; exact counts appear below. Totals in 2019, 2021, 2022, and 2023 include 1, 3, 1, and 1 unknown-age deaths.</p>
+<figure>
+<img src="charts/women_7yr_older_vs_young.svg" alt="Last 7 years: Japanese women lung cancer deaths, ages 75+ (+15.6%) vs. under 50 (−31.2%), 2018–2024">
+</figure>
+<div class="scroll"><table>
+<thead><tr><th>Year</th><th class="n">Under 50</th><th class="n">50+</th><th class="n">75+</th><th class="n">Under 50 share</th></tr></thead>
+<tbody>
+<tr><td>2018</td><td class="n">285</td><td class="n">21,642</td><td class="n">15,329</td><td class="n">1.30%</td></tr>
+<tr><td>2019</td><td class="n">285</td><td class="n">21,770</td><td class="n">15,685</td><td class="n">1.29%</td></tr>
+<tr><td>2020</td><td class="n">275</td><td class="n">22,063</td><td class="n">15,981</td><td class="n">1.23%</td></tr>
+<tr><td>2021</td><td class="n">233</td><td class="n">22,698</td><td class="n">16,496</td><td class="n">1.02%</td></tr>
+<tr><td>2022</td><td class="n">245</td><td class="n">22,667</td><td class="n">16,647</td><td class="n">1.07%</td></tr>
+<tr><td>2023</td><td class="n">214</td><td class="n">22,639</td><td class="n">16,949</td><td class="n">0.94%</td></tr>
+<tr><td>2024</td><td class="n">196</td><td class="n">23,040</td><td class="n">17,713</td><td class="n">0.84%</td></tr>
+</tbody></table></div>
+</section>
+</section>
+
+<section id="non-smokers">
+<h2>2. Smoking isn't the whole story</h2>
+<p class="caption">Japanese women with lung cancer compared with men (% only). 2025 final deaths: 22,785 women (30.8% of Japan's 73,935 lung cancer deaths; 37.2/100k; 14.2% of female cancer deaths). *5-year survival is for 2018 NCR diagnoses.</p>
+<p>In 2025, <strong>22,785 Japanese women</strong> died of lung cancer. Active smoking accounts for only <strong>18.3%</strong> of those deaths, while <strong>72.6%</strong> are not attributed to active or secondhand smoke—nearly double the non-tobacco share seen in men (37.7%).</p>
+<div class="scroll"><table>
+<thead><tr><th>Measure</th><th class="n">Japanese women</th><th class="n">Men (% comparison)</th></tr></thead>
+<tbody>
+<tr><td>Never-smokers (BioBank Japan)</td><td class="n">74.1%</td><td class="n">11.7%</td></tr>
+<tr><td>Not linked to tobacco (2015 est.)</td><td class="n">72.6%</td><td class="n">37.7%</td></tr>
+<tr><td>Active smoking (2015 est.)</td><td class="n">18.3%</td><td class="n">60.9%</td></tr>
+<tr><td>Secondhand smoke (2015 est.)</td><td class="n">9.1%</td><td class="n">1.4%</td></tr>
+<tr><td>5-year relative survival (2018 NCR)*</td><td class="n">48.8%</td><td class="n">34.3%</td></tr>
+<tr><td>Share of deaths at age 75+ (2024)</td><td class="n">76.2%</td><td class="n">67.4%</td></tr>
+<tr><td>Share of deaths at age 85+ (2024)</td><td class="n">38.4%</td><td class="n">23.5%</td></tr>
+</tbody></table></div>
+<figure>
+<img src="charts/never_smokers_women_vs_men.svg" alt="Never-smokers among lung cancer patients in Japan: women (74.1%) vs. men (11.7%)">
+</figure>
+<section id="exposures">
+<h3>Non-smoking exposures</h3>
+<p class="caption">Separate published estimates for Japan. Do not sum: years differ (2012–2016) and exposures overlap. PM2.5 and radon are overall Japan estimates.</p>
+<figure>
+<img src="charts/non_smoking_exposures_japan.svg" alt="Non-smoking lung cancer exposure estimates in Japan (independent overlapping estimates, do not sum)">
+</figure>
+<p>External exposures explain only part of lung cancer in Japanese women who never smoked. The dominant biological driver is the EGFR mutation.</p>
+</section>
+</section>
+
+<section id="egfr">
+<h2>3. EGFR mutations in never-smoking women</h2>
+<p class="caption">Never-smoking women with lung adenocarcinoma in five Japanese hospitals (Human Molecular Genetics 2017).</p>
+<p><strong>What is EGFR?</strong> EGFR (<em>epidermal growth factor receptor</em>) is a protein that sits on the surface of lung cells and acts like a normal growth switch: when it receives a chemical signal, it tells the cell to grow and repair itself, then shuts off. In <strong>EGFR-mutated lung cancer</strong>, a genetic change acquired during a person’s lifetime (not passed down to children) locks that switch in the “on” position, pushing lung cells to keep dividing and form a tumor—most often <strong>lung adenocarcinoma</strong>, the main type seen in never-smokers. Because the tumor depends on that single stuck switch, doctors test for EGFR mutations so patients can receive targeted oral medicines (EGFR inhibitors) that block the signal rather than relying only on chemotherapy.</p>
+<figure>
+<img src="charts/egfr_hospitals_japan_women.svg" alt="EGFR mutation rates in never-smoking Japanese women across five hospitals (HMG 2017)">
+</figure>
+<div class="scroll"><table>
+<thead><tr><th>Japanese hospital (HMG 2017)</th><th class="n">EGFR+</th><th class="n">Wild-type</th><th class="n">Known</th><th class="n">EGFR+ %</th><th class="n">Not examined</th></tr></thead>
+<tbody>
+<tr><td>NCCH</td><td class="n">1,089</td><td class="n">662</td><td class="n">1,751</td><td class="n">62.2%</td><td class="n">71</td></tr>
+<tr><td>NCCHE</td><td class="n">110</td><td class="n">72</td><td class="n">182</td><td class="n">60.4%</td><td class="n">323</td></tr>
+<tr><td>Kanagawa Cancer Center</td><td class="n">108</td><td class="n">31</td><td class="n">139</td><td class="n">77.7%</td><td class="n">0</td></tr>
+<tr><td>Akita University</td><td class="n">63</td><td class="n">57</td><td class="n">120</td><td class="n">52.5%</td><td class="n">10</td></tr>
+<tr><td>Gunma University</td><td class="n">119</td><td class="n">68</td><td class="n">187</td><td class="n">63.6%</td><td class="n">2</td></tr>
+<tr><td>Total (5 Japanese hospitals)</td><td class="n">1,489</td><td class="n">890</td><td class="n">2,379</td><td class="n">62.6%</td><td class="n">406</td></tr>
+</tbody></table></div>
+<p>Across the five hospitals, <strong>62.6%</strong> (1,489/2,379 with known status) of never-smoking Japanese women tested positive for EGFR: 637 exon 19 deletions, 743 exon 21 L858R, and 109 with an unknown exon subtype. Another 406 cases were not examined; 298 unexamined BioBank Japan cases are excluded.</p>
+<ol class="steps">
+<li><strong>A dormant mutation can already be present.</strong> In healthy lung tissue, 18% of samples carried EGFR driver mutations (Nature 2023). On their own, those cells usually stay quiet.</li>
+<li><strong>Air pollution can wake them.</strong> Fine particles (PM2.5) prompt lung immune cells to release the inflammatory signal IL-1β, pushing dormant EGFR-mutated cells toward tumor growth (Nature 2023).</li>
+<li><strong>Why aging matters alongside it.</strong> Hill et al. (Nature 2023) describes PM2.5-driven inflammation waking existing EGFR-mutated clones; separately, Japan's vital statistics show 76.2% of women's lung cancer deaths occur at age 75+.</li>
+</ol>
+<p>Female sex is independently linked to EGFR-mutated lung cancer. In a Japanese case-control study (PMC11158381), ever-smoking strongly raised the odds of non-EGFR lung cancer (odds ratio 4.05) but was not linked to EGFR-mutated disease (odds ratio 0.73). Female sex was the significant risk factor for EGFR-mutated cases, with <strong>2.19×</strong> higher odds than men (95% CI 1.41–3.39). Proposed explanations include estrogen pathways and inherited East Asian susceptibility (<em>Clinical Cancer Research</em>, 2008).</p>
+<p>Japan recommends biomarker testing for non-small cell lung cancer regardless of sex or smoking history, because EGFR-positive tumors can be treated with targeted oral drugs. Trial results describe study groups; individual treatment depends on stage, the exact mutation, and an oncologist’s advice.</p>
+</section>
+
+<section id="timeline">
+<h2>4. When it starts developing — and how long survival runs</h2>
+<p class="caption">Silent growth is shown from published doubling times and international evolutionary models, not as a fixed number of years. Survival after diagnosis depends on stage and treatment.</p>
+<p>Lung cancer can grow quietly before it is found, but there is no single clock. In a Japanese hospital series of non-small cell lung cancer, tumors with an EGFR mutation had a median volume doubling time of <strong>676 days</strong>, compared with <strong>139 days</strong> without an EGFR mutation (Nakamura et al., <em>Journal of Thoracic Oncology</em>, 2014). At Gunma University Hospital, adenocarcinomas with a ground-glass component doubled more slowly still: median <strong>725 days</strong>, versus <strong>177 days</strong> without that component (Obayashi et al., 2018). A doubling time describes how fast a visible nodule grows. It is not a measured span from the first mutated cell to diagnosis.</p>
+<p>International genome studies look further back. Gerstung et al. (<em>Nature</em>, 2020) estimated that driver mutations often precede diagnosis by several years, and sometimes decades, across cancer types. That paper does not give one year-count for lung adenocarcinoma. Hill et al. (<em>Nature</em>, 2023) found oncogenic EGFR mutations in <strong>18%</strong> of healthy lung tissue samples (54 of 295), which fits the idea that mutated cells can be present before a cancer is diagnosed. Both are international biological findings, not Japanese vital statistics.</p>
+<figure>
+<img src="charts/women_disease_timeline.svg" alt="When lung cancer starts developing — and how long survival runs (Japan data schematic)">
+</figure>
+<p>Among Japanese never-smoking women with lung adenocarcinoma at the National Cancer Center Japan, the mean age at diagnosis was <strong>59.9 years</strong> (standard deviation 8.1; n=625), <strong>3.3 years older</strong> than never-smoking men (n=105; mean 56.6 years; 95% CI for the difference 1.0–5.6). That figure is in Supplementary Table 1 of the 2024 <em>British Journal of Cancer</em> study. The series totals 730 people, and the authors note it is a case series that may not represent the population, because referral patterns can shift age at diagnosis.</p>
+<p>In BioBank Japan, which includes women who smoked, the mean age at study entry was <strong>65.9 years</strong> (standard deviation 9.8) for women with lung cancer, and <strong>64.7 years</strong> (standard deviation 9.4) among women registered within 90 days of diagnosis. Those are ages at study entry, not a never-smoker-only figure.</p>
+<p>After diagnosis, how long survival runs depends strongly on stage and on whether the tumor is EGFR-positive and treated. For lung cancers diagnosed in 2018, 5-year relative survival was <strong>48.8%</strong> for Japanese women overall. The national registry file reports stage only for both sexes combined: <strong>81.1%</strong> when localized, <strong>39.3%</strong> when regional, and <strong>11.7%</strong> when distant. Many localized cases are still alive at five years; distant disease is much less often survived that long.</p>
+<div class="scroll"><table>
+<thead><tr><th>Group</th><th>Measure</th><th class="n">Result</th><th>Scope</th></tr></thead>
+<tbody>
+<tr><td>Japanese women, all stages</td><td>5-year relative survival, 2018 diagnoses</td><td class="n">48.8%</td><td>Japan, women</td></tr>
+<tr><td>Localized</td><td>5-year relative survival, 2018 diagnoses</td><td class="n">81.1%</td><td>Japan, both sexes</td></tr>
+<tr><td>Regional</td><td>5-year relative survival, 2018 diagnoses</td><td class="n">39.3%</td><td>Japan, both sexes</td></tr>
+<tr><td>Distant</td><td>5-year relative survival, 2018 diagnoses</td><td class="n">11.7%</td><td>Japan, both sexes</td></tr>
+<tr><td>Advanced EGFR+, gefitinib</td><td>Median overall survival, NEJ009</td><td class="n">38.5 months</td><td>Japan trial</td></tr>
+<tr><td>Advanced EGFR+, gefitinib + chemotherapy</td><td>Median overall survival, NEJ009</td><td class="n">49.0 months</td><td>Japan trial</td></tr>
+<tr><td>No anticancer therapy, best supportive care</td><td>Median overall survival, 75 patients</td><td class="n">88 days</td><td>Japan, selected</td></tr>
+</tbody></table></div>
+<p>In NEJ009, a Japanese phase III trial in previously untreated advanced EGFR-mutated non-small cell lung cancer, updated median overall survival was <strong>38.5 months</strong> with gefitinib (95% CI 31.1–47.1) and <strong>49.0 months</strong> with gefitinib plus carboplatin and pemetrexed (95% CI 41.8–56.7). In that treated group, median survival was measured in years. The earlier FLAURA Japanese-subset report found that median overall survival had not yet been reached in either arm, so it is not used as a month figure here.</p>
+<p>Untreated disease can move much faster, but the verified Japanese figure is from a selected group. Among 75 patients with newly diagnosed non-small cell lung cancer who received only best supportive care, median overall survival was <strong>88 days</strong> (95% CI 41.9–134). Most were men (78.7%), the median age was 78, and many had poor performance status. That is not the course of a typical treated patient, and it is not a women-only or EGFR-only estimate.</p>
+
+<section id="earlier">
+<h3>Factors linked to earlier development</h3>
+<p class="caption">Rare inherited changes can be tied to unusually young lung adenocarcinoma. Common exposures and family history mostly change population risk, and do not by themselves show that a cancer started earlier.</p>
+<p>A few rare inherited conditions are linked to lung adenocarcinoma at a young age. More common factors—family history, secondhand smoke, reproductive history, and air pollution—are linked mainly to a higher chance of lung cancer. Japanese cohort studies of those common factors report risk, not a guaranteed earlier onset.</p>
+<div class="scroll"><table>
+<thead><tr><th>Factor</th><th>What research shows</th><th>Population / strength</th></tr></thead>
+<tbody>
+<tr><td>Family history of lung cancer</td><td>JPHC: first-degree family history, HR 1.95 (95% CI 1.31–2.88); women HR 2.65 (1.40–5.01); never-smokers HR 2.48 (1.27–4.84). No clear increase for adenocarcinoma.</td><td>Japan cohort. Higher risk, not shown as younger onset.</td></tr>
+<tr><td>Family history in younger women</td><td>BioBank Japan, women registered within 90 days of diagnosis: family history in 25.0% aged 20–59 vs. 11.0% aged 60+.</td><td>Japan. Descriptive only, not a risk ratio.</td></tr>
+<tr><td>Germline EGFR V843I</td><td>Rare familial mutation. Kumamoto proband was a 70-year-old woman. In a Tokyo family, the proband was 48 and her brother was diagnosed at 41.</td><td>Japan case families. Ages vary; not always young.</td></tr>
+<tr><td>Germline HER2 G660D</td><td>One Japanese pedigree: a female proband and her mother, light or never smokers, had multiple lung adenocarcinomas.</td><td>Japan, single pedigree. Rare.</td></tr>
+<tr><td>Li-Fraumeni syndrome (germline TP53)</td><td>Tokyo hospital series: 5 lung adenocarcinomas among 32 people with Li-Fraumeni syndrome; median age 34 years (range 29–53); 4 never smoked; EGFR alterations in all 4 tested.</td><td>Japan, small series. Linked to early onset.</td></tr>
+<tr><td>Secondhand smoke from a husband</td><td>JPHC lifelong never-smoking women: husband who smoked, adenocarcinoma HR 2.03 (95% CI 1.07–3.86). All lung cancer HR 1.34 (0.81–2.21).</td><td>Japan. Risk for adenocarcinoma, not age of onset. Childhood exposure was recorded, but the abstract does not give that result.</td></tr>
+<tr><td>Reproductive and hormonal history</td><td>JPHC 2021: fertility span ≥36 vs. ≤32 years, adenocarcinoma HR 1.48 (1.07–2.06); menopause ≥50 vs. ≤47 years, HR 1.41 (1.01–1.96). JPHC 2005: age at menarche, menopause, parity, and hormone use were not associated overall.</td><td>Japan, never-smoking women. Mixed and modest; risk, not younger onset.</td></tr>
+<tr><td>PM2.5 over 3 years</td><td>High vs. low 3-year cumulative PM2.5: EGFR-mutation frequency 73% vs. 40% (P = 0.03). Not seen after 20 years (50% vs. 38%, P = 0.35).</td><td>International (Hill et al., Nature 2023). Not a Japan-only or childhood finding.</td></tr>
+</tbody></table></div>
+<p>Younger patients often have different drivers. At Aichi Cancer Center, among 81 people diagnosed with lung adenocarcinoma at age 40 or younger (median age 36; 44% never smokers), 41% had an ALK translocation and 30% had an EGFR mutation. Among those without ALK, EGFR, or KRAS changes, 4 had HER2 mutations, 2 had RET translocations, and 2 had ROS1 translocations. That describes which drivers are found in younger patients, not what caused an earlier start.</p>
+<p>Germline EGFR T790M is described as a rare inherited predisposition favoring female never-smokers, but a Japanese review notes that reported affected families were Caucasian or East Indian, not East Asian. Cooking-fume evidence is mainly from other East Asian settings, and prior tuberculosis or fibrosis was not verified here as a cause of younger onset in Japanese never-smoking women.</p>
+</section>
+
+<div class="callout"><strong>Please note.</strong> These are population and trial figures. They do not predict any one person’s course. Stage at diagnosis, the exact mutation, treatment, age, and overall health all matter, and an oncologist is the right person to interpret an individual case.</div>
+</section>
+
+<section id="sources">
+<h2>Sources</h2>
+<p class="caption">30 sources cited above. Mortality, cohort, doubling-time, and survival figures are Japan-only unless marked international; evolutionary timing from Gerstung et al. and healthy-lung EGFR clones from Hill et al. are international biological findings.</p>
+<ol class="sources">
+<li>Vital Statistics of Japan (2025 final): lung cancer 73,935 deaths, 4.7% of all deaths. MHLW Japan, Sep 2026. <a href="https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/kakutei25/">https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/kakutei25/</a></li>
+<li>Vital Statistics of Japan 2025 final Table 9 (lung cancer deaths by sex). MHLW Japan, Nov 2026. <a href="https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/kakutei25/dl/03_toukeihyoR07.pdf">https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/kakutei25/dl/03_toukeihyoR07.pdf</a></li>
+<li>Vital Statistics of Japan 2025 annual summary, Table 7 (leading causes of death by age). MHLW Japan, Jun 2026. <a href="https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/geppo/nengai25/index.html">https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/geppo/nengai25/index.html</a></li>
+<li>Elderly population of Japan, Sept 15, 2026 (65+ 29.6%, 75+ 17.7%). Statistics Bureau of Japan (MIC), Sep 2026. <a href="https://www.stat.go.jp/data/topics/pdf/topi149_01.pdf">https://www.stat.go.jp/data/topics/pdf/topi149_01.pdf</a></li>
+<li>Cancer mortality from Vital Statistics in Japan, 1958–2024 (women's lung deaths by age and ASR). National Cancer Center Japan, Apr 2026. <a href="https://ganjoho.jp/reg_stat/statistics/data/dl/en.html">https://ganjoho.jp/reg_stat/statistics/data/dl/en.html</a></li>
+<li>National Cancer Registry: 5-year relative survival (2018 lung cancer diagnoses, by sex). National Cancer Center Japan, 2026. <a href="https://ganjoho.jp/reg_stat/statistics/data/dl/excel/cancer_survivalNCR(2016-2018).xlsx">https://ganjoho.jp/reg_stat/statistics/data/dl/excel/cancer_survivalNCR(2016-2018).xlsx</a></li>
+<li>Burden of cancer attributable to tobacco smoke in Japan in 2015. GHM Open · PMC11933966. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11933966/">https://pmc.ncbi.nlm.nih.gov/articles/PMC11933966/</a></li>
+<li>Characteristics and prognosis of Japanese male and female lung cancer patients (never-smokers: 74.1% women vs. 11.7% men). BioBank Japan · PMC5350589. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5350589/">https://pmc.ncbi.nlm.nih.gov/articles/PMC5350589/</a></li>
+<li>Ambient PM2.5 and lung cancer burden in Japan. GHM Open · Hori et al., 2021. <a href="https://www.jstage.jst.go.jp/article/ghmo/1/2/1_2021.01022/_article/-char/en">https://www.jstage.jst.go.jp/article/ghmo/1/2/1_2021.01022/_article/-char/en</a></li>
+<li>Residential radon and lung cancer mortality (Japan: 4.2%). Environ. Health Perspect. · PMC6072010, May 2018. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6072010/">https://pmc.ncbi.nlm.nih.gov/articles/PMC6072010/</a></li>
+<li>GWAS loci and EGFR status in never-smoking Asian women (Japan subset: 62.6%). Human Molecular Genetics, Jan 2017. <a href="https://doi.org/10.1093/hmg/ddw414">https://doi.org/10.1093/hmg/ddw414</a></li>
+<li>Lung adenocarcinoma promotion by air pollutants (PM2.5 and EGFR). Nature · Hill et al., Apr 2023. <a href="https://www.nature.com/articles/s41586-023-05874-3">https://www.nature.com/articles/s41586-023-05874-3</a></li>
+<li>Risk factors for NSCLC with and without EGFR mutation (smoking and sex). Japanese case-control study · PMC11158381. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11158381/">https://pmc.ncbi.nlm.nih.gov/articles/PMC11158381/</a></li>
+<li>Increased prevalence of EGFR-mutant lung cancer in women and East Asians. Clinical Cancer Research, Jul 2008. <a href="https://aacrjournals.org/clincancerres/article/14/13/4079/72860/Increased-Prevalence-of-EGFR-Mutant-Lung-Cancer-in">https://aacrjournals.org/clincancerres/article/14/13/4079/72860/Increased-Prevalence-of-EGFR-Mutant-Lung-Cancer-in</a></li>
+<li>Age at lung cancer diagnosis in females versus males who never smoke (NCC Japan, n=730: +3.3 yrs older in women). British Journal of Cancer, Feb 2024. <a href="https://www.nature.com/articles/s41416-024-02592-z">https://www.nature.com/articles/s41416-024-02592-z</a></li>
+<li>EGFR mutations and volume doubling time of NSCLC (EGFR-mutant median 676 days vs. 139 days). Journal of Thoracic Oncology · Nakamura et al., Sep 2014. <a href="https://doi.org/10.1097/jto.0000000000000022">https://doi.org/10.1097/jto.0000000000000022</a></li>
+<li>Volume doubling time of ground-glass adenocarcinoma (median 725 days vs. 177 days). Journal of Thoracic Disease · Gunma University · PMC6196174, Sep 2018. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6196174/">https://pmc.ncbi.nlm.nih.gov/articles/PMC6196174/</a></li>
+<li>The evolutionary history of 2,658 cancers (driver mutations can precede diagnosis by years to decades). Nature · Gerstung et al. · PMC7054212, Feb 2020. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7054212/">https://pmc.ncbi.nlm.nih.gov/articles/PMC7054212/</a></li>
+<li>Updated analysis of NEJ009 (median OS 38.5 months gefitinib; 49.0 months with chemotherapy). Journal of Clinical Oncology · PMC9622660, Aug 2022. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9622660/">https://pmc.ncbi.nlm.nih.gov/articles/PMC9622660/</a></li>
+<li>Newly diagnosed NSCLC receiving only best supportive care (median OS 88 days). Annals of the Japanese Respiratory Society, Jan 2015. <a href="https://www.jstage.jst.go.jp/article/jjrs/4/1/4_04010059/_article/-char/en">https://www.jstage.jst.go.jp/article/jjrs/4/1/4_04010059/_article/-char/en</a></li>
+<li>FLAURA Japanese subset (median overall survival not reached at that analysis). Japanese Journal of Clinical Oncology · PMC6322567, Jan 2019. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6322567/">https://pmc.ncbi.nlm.nih.gov/articles/PMC6322567/</a></li>
+<li>Family history of lung cancer and later lung cancer risk (JPHC: women HR 2.65). Chest · JPHC Study, Oct 2006. <a href="https://doi.org/10.1378/chest.130.4.968">https://doi.org/10.1378/chest.130.4.968</a></li>
+<li>Passive smoking and lung cancer in Japanese non-smoking women (husband smoking, adenocarcinoma HR 2.03). International Journal of Cancer · Kurahashi et al., 2008. <a href="https://doi.org/10.1002/ijc.23116">https://doi.org/10.1002/ijc.23116</a></li>
+<li>Reproductive factors and lung cancer risk among never-smoking Japanese women (21-year JPHC follow-up). Cancer Epidemiology, Biomarkers &amp; Prevention, 2021. <a href="https://doi.org/10.1158/1055-9965.EPI-20-1399">https://doi.org/10.1158/1055-9965.EPI-20-1399</a></li>
+<li>Reproductive factors, hormone use and lung cancer among never-smoking Japanese women. International Journal of Cancer · Liu et al., 2005. <a href="https://doi.org/10.1002/ijc.21229">https://doi.org/10.1002/ijc.21229</a></li>
+<li>Inherited lung cancer syndromes targeting never smokers (germline EGFR and Japanese HER2 G660D pedigree). Translational Lung Cancer Research · PMC6131180, 2018. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6131180/">https://pmc.ncbi.nlm.nih.gov/articles/PMC6131180/</a></li>
+<li>Germline EGFR V843I in a Kumamoto family with multiple lung adenocarcinomas. Annals of Thoracic Surgery, Mar 2008. <a href="https://doi.org/10.1016/j.athoracsur.2007.10.012">https://doi.org/10.1016/j.athoracsur.2007.10.012</a></li>
+<li>Predisposition to lung adenocarcinoma in a Japanese family harboring germline EGFR V843I. JCO Precision Oncology · PMC7446308, Jul 2019. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7446308/">https://pmc.ncbi.nlm.nih.gov/articles/PMC7446308/</a></li>
+<li>Li-Fraumeni syndrome-associated lung adenocarcinoma (median age 34 years). Lung Cancer · Cancer Institute Hospital, Tokyo, 2026. <a href="https://doi.org/10.1016/j.lungcan.2026.109559">https://doi.org/10.1016/j.lungcan.2026.109559</a></li>
+<li>Oncogenic alterations in young patients with lung adenocarcinoma (Aichi Cancer Center, age 40 or younger). Cancer · Tanaka et al., 2017. <a href="https://doi.org/10.1002/cncr.30539">https://doi.org/10.1002/cncr.30539</a></li>
+</ol>
+</section>
+</main>
+<footer class="wrap">
+<p>Article page: <a href="https://cursor.com/canvas/store-ebb5e1ba-3440-40f1-ba53-efc20166ced5/47e1ea86-2345-4e5c-bf58-b0cea6546dd8">Why Lung Cancer Hits Older Japanese Women Who Never Smoked</a>.</p>
+<p>GitHub Pages can be enabled at Settings → Pages → Deploy from a branch, using <code>main</code> and <code>/ (root)</code>.</p>
+</footer>
+</body>
+</html>
